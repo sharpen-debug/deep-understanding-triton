@@ -51,7 +51,8 @@
 
 
 速览，一图胜千言：
-![Alt text](./pic/flow-W1.png)
+
+![Alt text1](./pic/flow-W1.png)
 
 
 ---
@@ -81,8 +82,12 @@
 | 📝 **Day 03** | [加个 @triton.jit，凭啥 Python 就能原地起飞上 GPU？](https://mp.weixin.qq.com/s/fb9i-xSdopKa9yum0zsZVw) |
 | 📝 **Day 04** | [GPU 启动太麻烦，Triton 竟只用 2 行？真的假的](https://mp.weixin.qq.com/s/b1X2gwpJwZHQj_mhvyrpVQ) |
 | 🥚 **番外** | [Triton：一个破 [grid]，凭啥“藏着” GPU 启动的猫腻？](https://mp.weixin.qq.com/s/AkZZGVIlChyhsD4qY3XIfQ) |
-| 📝 **Day 05** | [磨刀砍柴Debug，连载中...（下一篇）](https://mp.weixin.qq.com/s/1_xwYX0nVzXBsskGNw39mA) |
-| 📝 **Day 06** | [磨刀砍柴Debug，连载中...](https://mp.weixin.qq.com/s/1_xwYX0nVzXBsskGNw39mA) |
+| 📝 **Day 05** | [图解 Triton：扒光 Python 代码在 GPU 上“飞”的底裤](https://mp.weixin.qq.com/s/lPDPb-PoyJyFq36QFT2q-A) |
+| 📝 **Day 06** | [图解 Triton：学完 vector-add 别得瑟，剩下 10 个教程同骨架](https://mp.weixin.qq.com/s/0xiQY7ysz2FyLI0XXKSxeA) |
+
+速览，一图胜千言：
+
+![Alt text2](./pic/flow-W2.png)
 
 ---
 
